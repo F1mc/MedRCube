@@ -57,10 +57,6 @@ MedRCube is built through a two-stage pipeline with **radiologist and clinical e
 
 ## 🌐 Results
 
-**37-model evaluation.** [Download accuracy and 95% confidence intervals (CSV)](results/MedRCube_37models_accuracy_95CI.csv) for all 37 models evaluated on the same 7,626 items. The file reports overall accuracy and results by task, imaging modality, and anatomical region. Intervals were estimated by bootstrap resampling over items. All values are percentages.
-
-### Original 33-model evaluation
-
 We benchmark **33 MLLMs** — 4 proprietary, 14 medical, and 15 general-purpose.
 
 <p align="center">
